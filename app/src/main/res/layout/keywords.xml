@@ -1,0 +1,19 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" style="@style/Card">
+    <TextView style="@style/Label" android:id="@+id/keyword_title"
+        android:gravity="center_vertical" android:drawablePadding="9dp" />
+    <TextView style="@style/Body" android:id="@+id/keyword_hint" android:layout_marginTop="6dp" />
+
+    <app.notinone.ChipGroup android:id="@+id/keywords"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="8dp" />
+
+    <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="10dp">
+        <EditText style="@style/Entry" android:id="@+id/input" android:hint="@string/keyword_hint"
+            android:paddingEnd="50dp" android:paddingStart="14dp" android:saveEnabled="false"
+            android:importantForAutofill="no" android:imeOptions="flagNoPersonalizedLearning|actionNext" />
+        <ImageButton style="@style/IconAction" android:id="@+id/add_keyword" android:tint="@color/accent"
+            android:contentDescription="@string/add_keywords"
+            android:layout_gravity="center_vertical|end" android:src="@drawable/ic_add" />
+    </FrameLayout>
+</LinearLayout>

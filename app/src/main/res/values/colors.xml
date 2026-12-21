@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="canvas">#F5F6FB</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="ink">#18192C</color>
+    <color name="muted">#585B72</color>
+    <color name="hint">#6A6D83</color>
+    <color name="edge">#E1E3EF</color>
+    <color name="field">#F6F7FC</color>
+    <color name="accent">#5141CD</color>
+    <color name="on_accent">#FFFFFF</color>
+    <color name="soft">#EDEAFF</color>
+    <color name="keep">#08705B</color>
+    <color name="keep_soft">#DEF7EF</color>
+    <color name="hide">#AE3450</color>
+    <color name="hide_soft">#FDE9EF</color>
+    <color name="brand">#5041CE</color>
+    <color name="mint">#80F9D2</color>
+    <color name="amber">#FFDC97</color>
+    <color name="hero_text">#F1EFFF</color>
+    <bool name="light_bars">true</bool>
+    <style name="BaseTheme" parent="android:style/Theme.Material.Light.NoActionBar" />
+</resources>

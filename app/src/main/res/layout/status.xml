@@ -1,0 +1,36 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:id="@+id/status_card" android:background="@drawable/hero">
+
+    <ImageView android:layout_width="170dp" android:layout_height="match_parent"
+        android:layout_gravity="end" android:scaleType="fitXY"
+        android:src="@drawable/orbits" android:importantForAccessibility="no" />
+
+    <LinearLayout style="@style/Column" android:padding="22dp">
+        <LinearLayout style="@style/Row">
+            <View android:id="@+id/status_dot" android:layout_width="9dp" android:layout_height="9dp"
+                android:background="@drawable/pill" android:backgroundTint="@color/amber" />
+            <TextView style="@style/Label" android:id="@+id/status_label"
+                android:layout_marginStart="8dp" android:textSize="11sp" android:letterSpacing="0.12"
+                android:textColor="@color/hero_text" android:text="@string/setup_label" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/Row" android:layout_marginTop="6dp">
+            <TextView style="@style/Heading" android:id="@+id/status_title"
+                android:layout_width="0dp" android:layout_weight="1" android:textSize="24sp"
+                android:textColor="@android:color/white" android:text="@string/setup_title" />
+            <Switch android:id="@+id/filter_switch"
+                android:layout_width="wrap_content" android:layout_height="48dp"
+                android:contentDescription="@string/switch_label" android:layout_marginStart="8dp"
+                android:thumb="@drawable/switch_thumb" android:track="@drawable/switch_track"
+                android:thumbTint="@color/brand" android:trackTint="@color/switch_tint"
+                android:showText="false" android:switchMinWidth="52dp" android:visibility="gone" />
+        </LinearLayout>
+
+        <TextView style="@style/Body" android:id="@+id/status_body" android:layout_marginTop="5dp"
+            android:textColor="@color/hero_text" android:text="@string/setup_body" />
+        <Button style="@style/Action" android:id="@+id/settings" android:layout_marginTop="18dp"
+            android:backgroundTint="@android:color/white" android:textColor="@color/brand"
+            android:text="@string/open_settings" />
+    </LinearLayout>
+</FrameLayout>

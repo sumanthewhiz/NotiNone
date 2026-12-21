@@ -1,0 +1,20 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/Row" android:background="@drawable/card" android:padding="16dp"
+    android:layout_marginTop="12dp" android:focusable="true"
+    android:foreground="?android:attr/selectableItemBackground">
+    <ImageView style="@style/AppIcon" android:id="@+id/app_icon" android:contentDescription="@null" />
+    <LinearLayout style="@style/Column" android:layout_width="0dp" android:layout_weight="1"
+        android:layout_marginHorizontal="14dp">
+        <TextView style="@style/Label" android:id="@+id/app_name" android:ellipsize="end"
+            android:maxLines="1" />
+        <app.notinone.ChipGroup android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="6dp">
+            <TextView style="@style/Badge" android:id="@+id/allow_count"
+                android:textColor="@color/keep" android:backgroundTint="@color/keep_soft" />
+            <TextView style="@style/Badge" android:id="@+id/disallow_count"
+                android:textColor="@color/hide" android:backgroundTint="@color/hide_soft" />
+        </app.notinone.ChipGroup>
+    </LinearLayout>
+    <ImageView android:layout_width="22dp" android:layout_height="22dp"
+        android:src="@drawable/ic_next" android:importantForAccessibility="no" />
+</LinearLayout>

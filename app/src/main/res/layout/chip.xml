@@ -1,0 +1,4 @@
+<Button xmlns:android="http://schemas.android.com/apk/res/android" style="@style/Action"
+    android:paddingHorizontal="14dp" android:paddingVertical="7dp" android:textSize="14sp"
+    android:drawableEnd="@drawable/ic_close" android:minHeight="48dp" android:minWidth="48dp"
+    android:singleLine="false" android:gravity="center_vertical" />

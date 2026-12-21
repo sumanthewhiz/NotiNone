@@ -1,0 +1,4 @@
+<resources>
+    <item name="allow_input" type="id" />
+    <item name="disallow_input" type="id" />
+</resources>
